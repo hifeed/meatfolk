@@ -81,7 +81,7 @@ const organizationJsonLd = {
   name: "Meatfolk",
   url: SITE_URL,
   logo: `${SITE_URL}/14.png`,
-  sameAs: ["https://instagram.com/meatfolk.id"],
+  sameAs: ["https://instagram.com/meatfolk"],
 };
 
 export default function RootLayout({

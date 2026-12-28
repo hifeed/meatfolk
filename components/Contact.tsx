@@ -50,13 +50,13 @@ export function Contact() {
               <span>0852-8671-0316</span>
             </a>
             <a
-              href="https://instagram.com/meatfolk.id"
+              href="https://instagram.com/meatfolk"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-primary transition-colors"
             >
               <Instagram size={20} className="text-outline flex-shrink-0" />
-              <span className="font-bold text-on-background">@meatfolk.id</span>
+              <span className="font-bold text-on-background">@meatfolk</span>
             </a>
           </div>
         </div>
