@@ -13,7 +13,7 @@ export function Footer() {
         </div>
         <div className="col-span-1 md:col-span-3 flex flex-wrap gap-x-6 md:gap-x-8 gap-y-4 md:justify-end items-start">
           <a
-            href="https://instagram.com/meatfolk.id"
+            href="https://instagram.com/meatfolk"
             target="_blank"
             rel="noopener noreferrer"
             className="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary rounded flex items-center gap-1"
