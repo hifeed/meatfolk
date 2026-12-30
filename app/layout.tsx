@@ -4,7 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 
 const SITE_URL = "https://www.meatfolk.com";
-const SITE_TITLE = "Meatfolk - Crafted by Farmers, Enjoyed by Food Lovers";
+const SITE_TITLE = "Daging Sapi Slice, Giling & Tetelan di Bandung | Meatfolk";
 const OG_IMAGE = "/hero-products.png";
 
 const hankenGrotesk = Hanken_Grotesk({
