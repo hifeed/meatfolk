@@ -22,10 +22,11 @@ export function Hero() {
             Crafted by Farmers
           </Badge>
           <h1 className="font-display-xl text-display-xl md:text-[64px] md:leading-[72px] text-on-background mb-6">
-            Setiap Potongan Daging Memiliki Cerita
+            Daging sapi siap masak dari peternak lokal
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
-            Bukan hanya tentang rasa yang lezat, tetapi tentang peternak yang
+            Setiap potongan daging memiliki cerita. Bukan hanya tentang rasa
+            yang lezat, tetapi tentang peternak yang
             merawat ternaknya dengan sepenuh hati, memastikan kualitas terbaik
             sampai ke meja makan Anda.
           </p>
